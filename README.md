@@ -2,7 +2,7 @@
 
 ### Hi there 👋
 
-🎓 I graduated from Hanyang University ERICA with a degree in `Computer Science`.
+🎓 I have a master's degree in `Computer Science and Engineering`.
 
 🤖 Currently, focusing on `Robotics` and `Physical AI`, using `ROS 2 Lyrical` for robot vision, control, and manipulation.
 
