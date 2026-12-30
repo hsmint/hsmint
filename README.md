@@ -4,11 +4,11 @@
 
 🎓 I graduated from Hanyang University ERICA with a degree in `Computer Science`.
 
-🤖 I focus on `Robotics` and `Physical AI`, using `ROS 2` for robot vision, control, and manipulation.
+🤖 Currently, focusing on `Robotics` and `Physical AI`, using `ROS 2 Lyrical` for robot vision, control, and manipulation.
 
-🌱 I'm also interested in `Federated Learning`, `Quantum Computing`, and `Quantum Machine Learning`.
+🌱 I'm also interested in `Federated Learning`, `Quantum Computing`.
 
-📝 I write TIL notes on `ROS 2`, `C++`, and robotics math on my [blog](https://hsmint.github.io).
+📝 Trying to write notes on what I've learned on my [blog](https://hsmint.github.io).
 
 📫 You can reach me at [hsmint.hong@gmail.com](mailto:hsmint.hong@gmail.com).
 
